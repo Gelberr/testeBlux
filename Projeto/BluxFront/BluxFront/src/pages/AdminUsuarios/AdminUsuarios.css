@@ -1,0 +1,76 @@
+/* src/pages/Admin/AdminUsuarios/AdminUsuarios.css */
+
+/* ── Container principal ─────────────────────────────────────────── */
+.au-container {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Cabeçalho ───────────────────────────────────────────────────── */
+.au-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.au-titulo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1e1e2e;
+  margin: 0;
+}
+
+/* ── Botão Novo Usuário ───────────────────────────────────────────── */
+.au-btn-novo {
+  background-color: #5c6bc0;
+  color: #fff;
+  border: none;
+  padding: 0.55rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.au-btn-novo:hover {
+  background-color: #3949ab;
+}
+
+/* ── Paginação ───────────────────────────────────────────────────── */
+.au-paginacao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.au-btn-pagina {
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  color: #374151;
+}
+
+.au-btn-pagina:hover:not(:disabled) {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.au-btn-pagina:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.au-pagina-info {
+  font-size: 0.95rem;
+  color: #6b7280;
+  min-width: 60px;
+  text-align: center;
+}

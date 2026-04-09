@@ -1,0 +1,103 @@
+/* Container principal do dashboard */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Título principal da página */
+.dashboard-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1e1e2d;
+}
+
+/* ===== CARDS ===== */
+
+/* Grid responsivo dos cards */
+.dashboard-cards {
+  display: grid;
+  /* Cria colunas automáticas com mínimo de 180px */
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.25rem;
+}
+
+/* Estilo base de cada card */
+.card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s;
+}
+
+/* Leve elevação ao passar o mouse */
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* Ícone do card */
+.card-icon {
+  font-size: 2rem;
+}
+
+/* Texto de rótulo do card (ex: "Ativos") */
+.card-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Valor numérico do card */
+.card-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+  color: #1e1e2d;
+}
+
+/* Cores de destaque por tipo de card */
+.card-total      { border-left: 4px solid #4f46e5; }
+.card-ativo      { border-left: 4px solid #10b981; }
+.card-inativo    { border-left: 4px solid #ef4444; }
+.card-manutencao { border-left: 4px solid #f59e0b; }
+.card-categoria  { border-left: 4px solid #6366f1; }
+
+/* ===== GRÁFICO ===== */
+
+/* Container do gráfico */
+.dashboard-chart {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+/* Título da seção do gráfico */
+.chart-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e1e2d;
+  margin-bottom: 1rem;
+}
+
+/* ===== ESTADOS DE FEEDBACK ===== */
+
+/* Mensagem de carregamento */
+.dashboard-loading {
+  text-align: center;
+  color: #6b7280;
+  font-size: 1rem;
+  margin-top: 3rem;
+}
+
+/* Mensagem de erro */
+.dashboard-error {
+  text-align: center;
+  color: #ef4444;
+  font-size: 1rem;
+  margin-top: 3rem;
+}

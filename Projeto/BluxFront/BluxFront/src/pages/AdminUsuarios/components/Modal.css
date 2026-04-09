@@ -1,0 +1,174 @@
+/* src/pages/Admin/AdminUsuarios/components/Modal.css */
+
+/* ── Overlay ─────────────────────────────────────────────────────── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── Caixa do modal ──────────────────────────────────────────────── */
+.modal-box {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 440px;
+  padding: 1.75rem;
+  animation: slideUp 0.2s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* ── Header ──────────────────────────────────────────────────────── */
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.modal-titulo {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1e1e2e;
+  margin: 0;
+}
+
+.modal-fechar {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #9ca3af;
+  cursor: pointer;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.modal-fechar:hover {
+  color: #374151;
+  background: #f3f4f6;
+}
+
+/* ── Formulário ──────────────────────────────────────────────────── */
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* ── Campo individual ────────────────────────────────────────────── */
+.modal-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.modal-campo label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.modal-campo input,
+.modal-campo select {
+  width: 100%;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  color: #111827;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.modal-campo input:focus,
+.modal-campo select:focus {
+  outline: none;
+  border-color: #5c6bc0;
+  box-shadow: 0 0 0 3px rgba(92, 107, 192, 0.15);
+}
+
+/* ── Erro ────────────────────────────────────────────────────────── */
+.modal-erro {
+  font-size: 0.85rem;
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  margin: 0;
+}
+
+/* ── Botões de ação ──────────────────────────────────────────────── */
+.modal-acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  padding-top: 0.25rem;
+}
+
+.modal-btn {
+  padding: 0.5rem 1.2rem;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  border: 1px solid transparent;
+}
+
+.modal-btn--cancelar {
+  background: #fff;
+  border-color: #d1d5db;
+  color: #374151;
+}
+
+.modal-btn--cancelar:hover {
+  background: #f3f4f6;
+}
+
+.modal-btn--salvar {
+  background: #5c6bc0;
+  color: #fff;
+}
+
+.modal-btn--salvar:hover {
+  background: #3949ab;
+}
+
+.modal-btn--salvar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ── Subtítulo do header (ID do usuário) ─────────────────────────── */
+.modal-subtitulo {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #9ca3af;
+  margin-left: 0.3rem;
+}
+
+/* ── Input desabilitado (email somente leitura) ───────────────────── */
+.modal-input--disabled {
+  background-color: #f9fafb !important;
+  color: #9ca3af !important;
+  cursor: not-allowed;
+  border-color: #e5e7eb !important;
+}

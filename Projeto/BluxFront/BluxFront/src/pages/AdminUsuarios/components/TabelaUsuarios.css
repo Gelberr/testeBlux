@@ -1,0 +1,141 @@
+/* src/pages/Admin/AdminUsuarios/components/TabelaUsuarios.css */
+
+/* ── Wrapper com scroll horizontal em telas pequenas ─────────────── */
+.tu-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Tabela ──────────────────────────────────────────────────────── */
+.tu-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: #fff;
+}
+
+/* ── Cabeçalho ───────────────────────────────────────────────────── */
+.tu-tabela thead tr {
+  background-color: #f3f4f6;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.tu-tabela th {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #374151;
+  white-space: nowrap;
+}
+
+/* TabelaUsuarios.css */
+.tu-tabela th:last-child {
+  text-align: center;
+}
+
+
+/* ── Linhas ──────────────────────────────────────────────────────── */
+.tu-tabela tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background 0.15s;
+}
+
+.tu-tabela tbody tr:last-child {
+  border-bottom: none;
+}
+
+.tu-tabela tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.tu-tabela td {
+  padding: 0.8rem 1rem;
+  color: #111827;
+  vertical-align: middle;
+}
+
+/* ── Data (mais suave) ───────────────────────────────────────────── */
+.tu-data {
+  color: #6b7280 !important;
+  font-size: 0.85rem;
+}
+
+/* ── Badge de status ─────────────────────────────────────────────── */
+.tu-badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.tu-badge--ativo {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.tu-badge--inativo {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* ── Célula de ações ─────────────────────────────────────────────── */
+.tu-acoes {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: nowrap;
+}
+
+/* ── Botões de ação ──────────────────────────────────────────────── */
+.tu-btn {
+  border: none;
+  background: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.tu-btn--editar {
+  color: #3b82f6;
+}
+
+.tu-btn--editar:hover {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+}
+
+.tu-btn--excluir {
+  color: #ef4444;
+}
+
+.tu-btn--excluir:hover {
+  background-color: #fef2f2;
+  color: #b91c1c;
+}
+
+/* ── Mensagem de estado vazio / loading ──────────────────────────── */
+.tu-mensagem {
+  text-align: center;
+  padding: 2rem 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* ── Badge de role ───────────────────────────────────────────────── */
+.tu-badge--admin {
+  background-color: #ede9fe;
+  color: #5b21b6;
+}
+
+.tu-badge--user {
+  background-color: #dbeafe;
+  color: #1e40af;
+}

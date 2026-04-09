@@ -1,0 +1,74 @@
+/* ── Equipamentos ─────────────────────────────────────── */
+.equipamento-thumb {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.equipamento-thumb-placeholder {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  font-size: 1.4rem;
+}
+
+/* Badge de manutenção */
+.badge-manutencao {
+  background: #fff3cd;
+  color: #856404;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Filtros */
+.filtros-container {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.filtro-busca {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  min-width: 260px;
+}
+
+.filtro-busca input {
+  flex: 1;
+}
+
+.filtro-selects {
+  display: flex;
+  gap: 8px;
+}
+
+/* Botões de ação extras */
+.btn-warning {
+  background: #ffc107;
+  color: #212529;
+  border: none;
+}
+
+.btn-warning:hover {
+  background: #e0a800;
+}
+
+.btn-ativo {
+  background: #198754;
+  color: white;
+  border: none;
+}
+
+.btn-ativo:hover {
+  background: #157347;
+}
